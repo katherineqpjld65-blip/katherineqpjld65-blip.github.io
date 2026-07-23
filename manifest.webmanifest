@@ -1,0 +1,1 @@
+{"name":"试卷净化器","short_name":"试卷净化","description":"扫描试卷、擦除答案并导出 A4 PDF","start_url":"/","display":"standalone","background_color":"#f3f6f4","theme_color":"#f3f6f4","orientation":"portrait","icons":[{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml"}]}
